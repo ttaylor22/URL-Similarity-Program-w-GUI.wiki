@@ -1,6 +1,6 @@
 # URL-Similarity-Program-w-GUI 
 
-The program reads 1000 data sources -- web pages or other (text) data accessible with a URL. It seeds this with one or more root URLs, and then recursively add more. For each source, the program maintains at least the frequencies of keys; normally space/symbol-delimited words, but possibly other features, as discussed in class. It does so separately (or with different weights) for normal text vs (meta tags).
+The program reads 1000 data sources -- web pages or other (text) data accessible with a URL. It seeds this with one or more root URLs, and then recursively add more. For each source, the program maintains at least the frequencies of keys; normally space/symbol-delimited words. It does so separately (or with different weights) for normal text vs (meta tags).
 The user can enter any other URL and the program reports which other known source is most closely related, using a similarity metric such as weighted cosine vector.
 
 It uses a custom persistent hash table class implement for maintaining per-source key frequencies and encrypting data using Huffman's compression/decompression algorithm.  
